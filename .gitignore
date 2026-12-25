@@ -1,0 +1,6 @@
+# Data that the reader downloads, and tables made from them
+data/*
+!data/virginia.csv
+results/model_fold*.mat
+results/aridity.mat
+results/places_table.mat
